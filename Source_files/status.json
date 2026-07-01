@@ -1,0 +1,4698 @@
+[
+  {
+    "status_id": "STA000073",
+    "order_id": "ORD00019",
+    "status": "PLACED",
+    "updated_at": "2025-01-01 16:34:02",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000059",
+    "order_id": "ORD00015",
+    "status": "PLACED",
+    "updated_at": "2025-01-02 13:31:39",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000060",
+    "order_id": "ORD00015",
+    "status": "CONFIRMED",
+    "updated_at": "2025-01-02 17:31:39",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000061",
+    "order_id": "ORD00015",
+    "status": "PACKED",
+    "updated_at": "2025-01-03 21:31:39",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000062",
+    "order_id": "ORD00015",
+    "status": "SHIPPED",
+    "updated_at": "2025-01-05 03:31:39",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000063",
+    "order_id": "ORD00015",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-01-05 05:31:39",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000207",
+    "order_id": "ORD00053",
+    "status": "PLACED",
+    "updated_at": "2025-01-15 00:26:15",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000284",
+    "order_id": "ORD00073",
+    "status": "PLACED",
+    "updated_at": "2025-01-18 06:43:23",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000368",
+    "order_id": "ORD00094",
+    "status": "PLACED",
+    "updated_at": "2025-01-23 15:36:57",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000369",
+    "order_id": "ORD00094",
+    "status": "CONFIRMED",
+    "updated_at": "2025-01-23 17:36:57",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000428",
+    "order_id": "ORD00111",
+    "status": "PLACED",
+    "updated_at": "2025-02-05 07:19:32",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000429",
+    "order_id": "ORD00111",
+    "status": "CONFIRMED",
+    "updated_at": "2025-02-05 19:19:32",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000430",
+    "order_id": "ORD00111",
+    "status": "PACKED",
+    "updated_at": "2025-02-06 22:19:32",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000550",
+    "order_id": "ORD00139",
+    "status": "PLACED",
+    "updated_at": "2025-02-11 12:41:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000551",
+    "order_id": "ORD00139",
+    "status": "CONFIRMED",
+    "updated_at": "2025-02-11 14:41:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000126",
+    "order_id": "ORD00031",
+    "status": "PLACED",
+    "updated_at": "2025-02-20 02:18:45",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000127",
+    "order_id": "ORD00031",
+    "status": "CONFIRMED",
+    "updated_at": "2025-02-21 03:18:45",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000539",
+    "order_id": "ORD00137",
+    "status": "PLACED",
+    "updated_at": "2025-02-24 05:09:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000540",
+    "order_id": "ORD00137",
+    "status": "CONFIRMED",
+    "updated_at": "2025-02-25 03:09:58",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000541",
+    "order_id": "ORD00137",
+    "status": "PACKED",
+    "updated_at": "2025-02-26 08:09:58",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000542",
+    "order_id": "ORD00137",
+    "status": "SHIPPED",
+    "updated_at": "2025-02-27 11:09:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000543",
+    "order_id": "ORD00137",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-02-27 19:09:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000544",
+    "order_id": "ORD00137",
+    "status": "DELIVERED",
+    "updated_at": "2025-02-28 23:09:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000262",
+    "order_id": "ORD00066",
+    "status": "PLACED",
+    "updated_at": "2025-03-01 08:18:38",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000573",
+    "order_id": "ORD00146",
+    "status": "PLACED",
+    "updated_at": "2025-03-03 07:27:51",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000405",
+    "order_id": "ORD00104",
+    "status": "PLACED",
+    "updated_at": "2025-03-12 17:12:28",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000363",
+    "order_id": "ORD00093",
+    "status": "PLACED",
+    "updated_at": "2025-03-12 21:47:34",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000406",
+    "order_id": "ORD00104",
+    "status": "CONFIRMED",
+    "updated_at": "2025-03-13 06:12:28",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000407",
+    "order_id": "ORD00104",
+    "status": "PACKED",
+    "updated_at": "2025-03-13 21:12:28",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000364",
+    "order_id": "ORD00093",
+    "status": "CONFIRMED",
+    "updated_at": "2025-03-14 03:47:34",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000512",
+    "order_id": "ORD00130",
+    "status": "PLACED",
+    "updated_at": "2025-03-14 14:56:06",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000408",
+    "order_id": "ORD00104",
+    "status": "SHIPPED",
+    "updated_at": "2025-03-14 20:12:28",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000365",
+    "order_id": "ORD00093",
+    "status": "PACKED",
+    "updated_at": "2025-03-14 21:47:34",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000513",
+    "order_id": "ORD00130",
+    "status": "CONFIRMED",
+    "updated_at": "2025-03-15 00:56:06",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000514",
+    "order_id": "ORD00130",
+    "status": "PACKED",
+    "updated_at": "2025-03-15 19:56:06",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000366",
+    "order_id": "ORD00093",
+    "status": "SHIPPED",
+    "updated_at": "2025-03-16 01:47:34",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000515",
+    "order_id": "ORD00130",
+    "status": "SHIPPED",
+    "updated_at": "2025-03-16 21:56:06",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000367",
+    "order_id": "ORD00093",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-03-17 05:47:34",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000516",
+    "order_id": "ORD00130",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-03-17 16:56:06",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000349",
+    "order_id": "ORD00089",
+    "status": "PLACED",
+    "updated_at": "2025-03-20 09:55:54",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000350",
+    "order_id": "ORD00089",
+    "status": "CONFIRMED",
+    "updated_at": "2025-03-20 22:55:54",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000351",
+    "order_id": "ORD00089",
+    "status": "PACKED",
+    "updated_at": "2025-03-21 14:55:54",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000180",
+    "order_id": "ORD00046",
+    "status": "PLACED",
+    "updated_at": "2025-03-24 15:23:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000576",
+    "order_id": "ORD00148",
+    "status": "PLACED",
+    "updated_at": "2025-03-25 11:25:54",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000577",
+    "order_id": "ORD00148",
+    "status": "CONFIRMED",
+    "updated_at": "2025-03-25 19:25:54",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000181",
+    "order_id": "ORD00046",
+    "status": "CONFIRMED",
+    "updated_at": "2025-03-25 21:23:13",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000182",
+    "order_id": "ORD00046",
+    "status": "PACKED",
+    "updated_at": "2025-03-26 14:23:13",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000183",
+    "order_id": "ORD00046",
+    "status": "SHIPPED",
+    "updated_at": "2025-03-26 18:23:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000578",
+    "order_id": "ORD00148",
+    "status": "PACKED",
+    "updated_at": "2025-03-26 20:25:54",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000579",
+    "order_id": "ORD00148",
+    "status": "SHIPPED",
+    "updated_at": "2025-03-27 07:25:54",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000184",
+    "order_id": "ORD00046",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-03-27 12:23:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000185",
+    "order_id": "ORD00046",
+    "status": "DELIVERED",
+    "updated_at": "2025-03-27 21:23:13",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000580",
+    "order_id": "ORD00148",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-03-28 10:25:54",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000581",
+    "order_id": "ORD00148",
+    "status": "DELIVERED",
+    "updated_at": "2025-03-29 03:25:54",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000016",
+    "order_id": "ORD00005",
+    "status": "PLACED",
+    "updated_at": "2025-03-29 18:28:49",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000017",
+    "order_id": "ORD00005",
+    "status": "CONFIRMED",
+    "updated_at": "2025-03-30 12:28:49",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000018",
+    "order_id": "ORD00005",
+    "status": "PACKED",
+    "updated_at": "2025-03-30 15:28:49",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000499",
+    "order_id": "ORD00127",
+    "status": "PLACED",
+    "updated_at": "2025-03-31 03:49:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000164",
+    "order_id": "ORD00042",
+    "status": "PLACED",
+    "updated_at": "2025-03-31 18:02:50",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000500",
+    "order_id": "ORD00127",
+    "status": "CONFIRMED",
+    "updated_at": "2025-03-31 20:49:58",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000501",
+    "order_id": "ORD00127",
+    "status": "PACKED",
+    "updated_at": "2025-04-01 02:49:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000502",
+    "order_id": "ORD00127",
+    "status": "SHIPPED",
+    "updated_at": "2025-04-01 14:49:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000165",
+    "order_id": "ORD00042",
+    "status": "CONFIRMED",
+    "updated_at": "2025-04-01 16:02:50",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000166",
+    "order_id": "ORD00042",
+    "status": "PACKED",
+    "updated_at": "2025-04-02 09:02:50",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000503",
+    "order_id": "ORD00127",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-04-02 11:49:58",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000167",
+    "order_id": "ORD00042",
+    "status": "SHIPPED",
+    "updated_at": "2025-04-03 12:02:50",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000504",
+    "order_id": "ORD00127",
+    "status": "DELIVERED",
+    "updated_at": "2025-04-03 16:49:58",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000168",
+    "order_id": "ORD00042",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-04-03 23:02:50",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000169",
+    "order_id": "ORD00042",
+    "status": "DELIVERED",
+    "updated_at": "2025-04-04 03:02:50",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000170",
+    "order_id": "ORD00042",
+    "status": "RETURNED",
+    "updated_at": "2025-04-04 10:02:50",
+    "updated_by": "customer_support",
+    "notes": "Wrong item delivered"
+  },
+  {
+    "status_id": "STA000100",
+    "order_id": "ORD00026",
+    "status": "PLACED",
+    "updated_at": "2025-04-05 11:17:17",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000101",
+    "order_id": "ORD00026",
+    "status": "CONFIRMED",
+    "updated_at": "2025-04-06 02:17:17",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000102",
+    "order_id": "ORD00026",
+    "status": "PACKED",
+    "updated_at": "2025-04-07 03:17:17",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000422",
+    "order_id": "ORD00108",
+    "status": "PLACED",
+    "updated_at": "2025-04-08 00:51:39",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000013",
+    "order_id": "ORD00004",
+    "status": "PLACED",
+    "updated_at": "2025-04-12 18:39:18",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000014",
+    "order_id": "ORD00004",
+    "status": "CONFIRMED",
+    "updated_at": "2025-04-13 15:39:18",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000015",
+    "order_id": "ORD00004",
+    "status": "PACKED",
+    "updated_at": "2025-04-14 07:39:18",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000431",
+    "order_id": "ORD00112",
+    "status": "PLACED",
+    "updated_at": "2025-04-17 05:57:40",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000432",
+    "order_id": "ORD00112",
+    "status": "CONFIRMED",
+    "updated_at": "2025-04-17 16:57:40",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000433",
+    "order_id": "ORD00112",
+    "status": "PACKED",
+    "updated_at": "2025-04-18 13:57:40",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000434",
+    "order_id": "ORD00112",
+    "status": "SHIPPED",
+    "updated_at": "2025-04-19 06:57:40",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000435",
+    "order_id": "ORD00112",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-04-19 13:57:40",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000436",
+    "order_id": "ORD00112",
+    "status": "DELIVERED",
+    "updated_at": "2025-04-20 01:57:40",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000494",
+    "order_id": "ORD00125",
+    "status": "PLACED",
+    "updated_at": "2025-04-26 10:08:34",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000495",
+    "order_id": "ORD00125",
+    "status": "CONFIRMED",
+    "updated_at": "2025-04-26 21:08:34",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000496",
+    "order_id": "ORD00125",
+    "status": "PACKED",
+    "updated_at": "2025-04-27 04:08:34",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000437",
+    "order_id": "ORD00113",
+    "status": "PLACED",
+    "updated_at": "2025-05-02 03:30:56",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000438",
+    "order_id": "ORD00113",
+    "status": "CONFIRMED",
+    "updated_at": "2025-05-02 15:30:56",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000439",
+    "order_id": "ORD00113",
+    "status": "PACKED",
+    "updated_at": "2025-05-03 01:30:56",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000440",
+    "order_id": "ORD00113",
+    "status": "SHIPPED",
+    "updated_at": "2025-05-03 14:30:56",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000441",
+    "order_id": "ORD00113",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-05-04 10:30:56",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000385",
+    "order_id": "ORD00098",
+    "status": "PLACED",
+    "updated_at": "2025-05-04 18:52:44",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000386",
+    "order_id": "ORD00098",
+    "status": "CONFIRMED",
+    "updated_at": "2025-05-04 22:52:44",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000442",
+    "order_id": "ORD00113",
+    "status": "DELIVERED",
+    "updated_at": "2025-05-05 06:30:56",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000387",
+    "order_id": "ORD00098",
+    "status": "PACKED",
+    "updated_at": "2025-05-05 12:52:44",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000388",
+    "order_id": "ORD00098",
+    "status": "SHIPPED",
+    "updated_at": "2025-05-06 07:52:44",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000389",
+    "order_id": "ORD00098",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-05-06 10:52:44",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000390",
+    "order_id": "ORD00098",
+    "status": "DELIVERED",
+    "updated_at": "2025-05-07 10:52:44",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000078",
+    "order_id": "ORD00021",
+    "status": "PLACED",
+    "updated_at": "2025-05-13 10:16:36",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000079",
+    "order_id": "ORD00021",
+    "status": "CONFIRMED",
+    "updated_at": "2025-05-14 09:16:36",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000080",
+    "order_id": "ORD00021",
+    "status": "CANCELLED",
+    "updated_at": "2025-05-15 03:16:36",
+    "updated_by": "courier_partner",
+    "notes": "Customer requested cancellation"
+  },
+  {
+    "status_id": "STA000319",
+    "order_id": "ORD00083",
+    "status": "PLACED",
+    "updated_at": "2025-05-29 22:14:05",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000320",
+    "order_id": "ORD00083",
+    "status": "CONFIRMED",
+    "updated_at": "2025-05-30 07:14:05",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000043",
+    "order_id": "ORD00011",
+    "status": "PLACED",
+    "updated_at": "2025-05-31 07:12:00",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000321",
+    "order_id": "ORD00083",
+    "status": "PACKED",
+    "updated_at": "2025-05-31 13:14:05",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000044",
+    "order_id": "ORD00011",
+    "status": "CONFIRMED",
+    "updated_at": "2025-06-01 11:12:00",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000322",
+    "order_id": "ORD00083",
+    "status": "SHIPPED",
+    "updated_at": "2025-06-01 12:14:05",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000323",
+    "order_id": "ORD00083",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-06-02 03:14:05",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000153",
+    "order_id": "ORD00040",
+    "status": "PLACED",
+    "updated_at": "2025-06-05 06:21:08",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000154",
+    "order_id": "ORD00040",
+    "status": "CONFIRMED",
+    "updated_at": "2025-06-06 04:21:08",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000155",
+    "order_id": "ORD00040",
+    "status": "PACKED",
+    "updated_at": "2025-06-07 01:21:08",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000156",
+    "order_id": "ORD00040",
+    "status": "SHIPPED",
+    "updated_at": "2025-06-07 19:21:08",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000157",
+    "order_id": "ORD00040",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-06-08 15:21:08",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000256",
+    "order_id": "ORD00065",
+    "status": "PLACED",
+    "updated_at": "2025-06-12 04:26:50",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000257",
+    "order_id": "ORD00065",
+    "status": "CONFIRMED",
+    "updated_at": "2025-06-13 10:26:50",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000258",
+    "order_id": "ORD00065",
+    "status": "PACKED",
+    "updated_at": "2025-06-14 15:26:50",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000259",
+    "order_id": "ORD00065",
+    "status": "SHIPPED",
+    "updated_at": "2025-06-15 01:26:50",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000520",
+    "order_id": "ORD00133",
+    "status": "PLACED",
+    "updated_at": "2025-06-16 02:44:19",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000260",
+    "order_id": "ORD00065",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-06-16 04:26:50",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000521",
+    "order_id": "ORD00133",
+    "status": "CONFIRMED",
+    "updated_at": "2025-06-16 09:44:19",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000261",
+    "order_id": "ORD00065",
+    "status": "DELIVERED",
+    "updated_at": "2025-06-16 16:26:50",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000522",
+    "order_id": "ORD00133",
+    "status": "PACKED",
+    "updated_at": "2025-06-17 12:44:19",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000523",
+    "order_id": "ORD00133",
+    "status": "SHIPPED",
+    "updated_at": "2025-06-18 16:44:19",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000524",
+    "order_id": "ORD00133",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-06-19 19:44:19",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000094",
+    "order_id": "ORD00025",
+    "status": "PLACED",
+    "updated_at": "2025-06-20 11:29:40",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000525",
+    "order_id": "ORD00133",
+    "status": "DELIVERED",
+    "updated_at": "2025-06-20 15:44:19",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000095",
+    "order_id": "ORD00025",
+    "status": "CONFIRMED",
+    "updated_at": "2025-06-21 05:29:40",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000096",
+    "order_id": "ORD00025",
+    "status": "PACKED",
+    "updated_at": "2025-06-22 09:29:40",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000097",
+    "order_id": "ORD00025",
+    "status": "SHIPPED",
+    "updated_at": "2025-06-22 19:29:40",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000098",
+    "order_id": "ORD00025",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-06-23 21:29:40",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000040",
+    "order_id": "ORD00010",
+    "status": "PLACED",
+    "updated_at": "2025-06-23 23:27:54",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000099",
+    "order_id": "ORD00025",
+    "status": "DELIVERED",
+    "updated_at": "2025-06-24 08:29:40",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000041",
+    "order_id": "ORD00010",
+    "status": "CONFIRMED",
+    "updated_at": "2025-06-24 17:27:54",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000312",
+    "order_id": "ORD00081",
+    "status": "PLACED",
+    "updated_at": "2025-06-25 03:43:25",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000313",
+    "order_id": "ORD00081",
+    "status": "CONFIRMED",
+    "updated_at": "2025-06-25 12:43:25",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000042",
+    "order_id": "ORD00010",
+    "status": "PACKED",
+    "updated_at": "2025-06-25 16:27:54",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000314",
+    "order_id": "ORD00081",
+    "status": "PACKED",
+    "updated_at": "2025-06-25 16:43:25",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000417",
+    "order_id": "ORD00107",
+    "status": "PLACED",
+    "updated_at": "2025-06-25 20:45:45",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000418",
+    "order_id": "ORD00107",
+    "status": "CONFIRMED",
+    "updated_at": "2025-06-25 22:45:45",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000419",
+    "order_id": "ORD00107",
+    "status": "PACKED",
+    "updated_at": "2025-06-26 11:45:45",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000315",
+    "order_id": "ORD00081",
+    "status": "SHIPPED",
+    "updated_at": "2025-06-26 13:43:25",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000316",
+    "order_id": "ORD00081",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-06-27 05:43:25",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000420",
+    "order_id": "ORD00107",
+    "status": "SHIPPED",
+    "updated_at": "2025-06-27 08:45:45",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000317",
+    "order_id": "ORD00081",
+    "status": "DELIVERED",
+    "updated_at": "2025-06-27 14:43:25",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000421",
+    "order_id": "ORD00107",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-06-28 13:45:45",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000263",
+    "order_id": "ORD00067",
+    "status": "PLACED",
+    "updated_at": "2025-06-30 16:01:47",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000264",
+    "order_id": "ORD00067",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-01 20:01:47",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000459",
+    "order_id": "ORD00118",
+    "status": "PLACED",
+    "updated_at": "2025-07-01 23:24:36",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000460",
+    "order_id": "ORD00118",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-02 15:24:36",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000081",
+    "order_id": "ORD00022",
+    "status": "PLACED",
+    "updated_at": "2025-07-03 05:16:04",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000461",
+    "order_id": "ORD00118",
+    "status": "PACKED",
+    "updated_at": "2025-07-03 05:24:36",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000082",
+    "order_id": "ORD00022",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-03 19:16:04",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000083",
+    "order_id": "ORD00022",
+    "status": "PACKED",
+    "updated_at": "2025-07-03 22:16:04",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000462",
+    "order_id": "ORD00118",
+    "status": "SHIPPED",
+    "updated_at": "2025-07-04 07:24:36",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000084",
+    "order_id": "ORD00022",
+    "status": "SHIPPED",
+    "updated_at": "2025-07-04 11:16:04",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000463",
+    "order_id": "ORD00118",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-07-04 20:24:36",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000031",
+    "order_id": "ORD00008",
+    "status": "PLACED",
+    "updated_at": "2025-07-04 21:06:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000032",
+    "order_id": "ORD00008",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-05 03:06:13",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000470",
+    "order_id": "ORD00120",
+    "status": "PLACED",
+    "updated_at": "2025-07-05 07:21:59",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000085",
+    "order_id": "ORD00022",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-07-05 12:16:04",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000033",
+    "order_id": "ORD00008",
+    "status": "PACKED",
+    "updated_at": "2025-07-05 14:06:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000471",
+    "order_id": "ORD00120",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-05 18:21:59",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000115",
+    "order_id": "ORD00029",
+    "status": "PLACED",
+    "updated_at": "2025-07-05 23:51:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000034",
+    "order_id": "ORD00008",
+    "status": "SHIPPED",
+    "updated_at": "2025-07-06 12:06:13",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000116",
+    "order_id": "ORD00029",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-06 12:51:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000117",
+    "order_id": "ORD00029",
+    "status": "PACKED",
+    "updated_at": "2025-07-06 14:51:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000472",
+    "order_id": "ORD00120",
+    "status": "PACKED",
+    "updated_at": "2025-07-06 21:21:59",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000473",
+    "order_id": "ORD00120",
+    "status": "SHIPPED",
+    "updated_at": "2025-07-06 23:21:59",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000035",
+    "order_id": "ORD00008",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-07-07 16:06:13",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000118",
+    "order_id": "ORD00029",
+    "status": "SHIPPED",
+    "updated_at": "2025-07-07 19:51:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000119",
+    "order_id": "ORD00029",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-07-07 22:51:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000120",
+    "order_id": "ORD00029",
+    "status": "DELIVERED",
+    "updated_at": "2025-07-08 02:51:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000036",
+    "order_id": "ORD00008",
+    "status": "DELIVERED",
+    "updated_at": "2025-07-08 15:06:13",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000458",
+    "order_id": "ORD00117",
+    "status": "PLACED",
+    "updated_at": "2025-07-09 06:27:11",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000370",
+    "order_id": "ORD00095",
+    "status": "PLACED",
+    "updated_at": "2025-07-10 13:10:12",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000371",
+    "order_id": "ORD00095",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-11 12:10:12",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000372",
+    "order_id": "ORD00095",
+    "status": "PACKED",
+    "updated_at": "2025-07-11 14:10:12",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000373",
+    "order_id": "ORD00095",
+    "status": "SHIPPED",
+    "updated_at": "2025-07-12 09:10:12",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000374",
+    "order_id": "ORD00095",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-07-12 11:10:12",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000375",
+    "order_id": "ORD00095",
+    "status": "DELIVERED",
+    "updated_at": "2025-07-13 05:10:12",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000025",
+    "order_id": "ORD00007",
+    "status": "PLACED",
+    "updated_at": "2025-07-14 17:34:17",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000026",
+    "order_id": "ORD00007",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-14 21:34:17",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000027",
+    "order_id": "ORD00007",
+    "status": "PACKED",
+    "updated_at": "2025-07-15 02:34:17",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000028",
+    "order_id": "ORD00007",
+    "status": "SHIPPED",
+    "updated_at": "2025-07-15 13:34:17",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000012",
+    "order_id": "ORD00003",
+    "status": "PLACED",
+    "updated_at": "2025-07-15 14:14:21",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000029",
+    "order_id": "ORD00007",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-07-16 14:34:17",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000030",
+    "order_id": "ORD00007",
+    "status": "DELIVERED",
+    "updated_at": "2025-07-17 02:34:17",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000382",
+    "order_id": "ORD00097",
+    "status": "PLACED",
+    "updated_at": "2025-07-17 20:28:50",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000509",
+    "order_id": "ORD00129",
+    "status": "PLACED",
+    "updated_at": "2025-07-18 02:29:24",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000510",
+    "order_id": "ORD00129",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-18 11:29:24",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000383",
+    "order_id": "ORD00097",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-18 16:28:50",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000511",
+    "order_id": "ORD00129",
+    "status": "PACKED",
+    "updated_at": "2025-07-18 18:29:24",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000384",
+    "order_id": "ORD00097",
+    "status": "PACKED",
+    "updated_at": "2025-07-19 16:28:50",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000051",
+    "order_id": "ORD00013",
+    "status": "PLACED",
+    "updated_at": "2025-07-26 20:39:06",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000267",
+    "order_id": "ORD00069",
+    "status": "PLACED",
+    "updated_at": "2025-07-27 09:44:53",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000268",
+    "order_id": "ORD00069",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-27 21:44:53",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000052",
+    "order_id": "ORD00013",
+    "status": "CONFIRMED",
+    "updated_at": "2025-07-27 22:39:06",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000053",
+    "order_id": "ORD00013",
+    "status": "PACKED",
+    "updated_at": "2025-07-28 16:39:06",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000054",
+    "order_id": "ORD00013",
+    "status": "SHIPPED",
+    "updated_at": "2025-07-28 23:39:06",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000055",
+    "order_id": "ORD00013",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-07-30 02:39:06",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000056",
+    "order_id": "ORD00013",
+    "status": "DELIVERED",
+    "updated_at": "2025-07-31 07:39:06",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000318",
+    "order_id": "ORD00082",
+    "status": "PLACED",
+    "updated_at": "2025-08-01 15:00:34",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000285",
+    "order_id": "ORD00074",
+    "status": "PLACED",
+    "updated_at": "2025-08-05 17:12:51",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000526",
+    "order_id": "ORD00134",
+    "status": "PLACED",
+    "updated_at": "2025-08-05 19:53:16",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000527",
+    "order_id": "ORD00134",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-06 15:53:16",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000286",
+    "order_id": "ORD00074",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-06 16:12:51",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000287",
+    "order_id": "ORD00074",
+    "status": "PACKED",
+    "updated_at": "2025-08-07 16:12:51",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000288",
+    "order_id": "ORD00074",
+    "status": "SHIPPED",
+    "updated_at": "2025-08-07 20:12:51",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000528",
+    "order_id": "ORD00134",
+    "status": "PACKED",
+    "updated_at": "2025-08-07 20:53:16",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000529",
+    "order_id": "ORD00134",
+    "status": "SHIPPED",
+    "updated_at": "2025-08-08 02:53:16",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000530",
+    "order_id": "ORD00134",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-08-08 05:53:16",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000007",
+    "order_id": "ORD00002",
+    "status": "PLACED",
+    "updated_at": "2025-08-08 22:19:03",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000289",
+    "order_id": "ORD00074",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-08-08 23:12:51",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000531",
+    "order_id": "ORD00134",
+    "status": "DELIVERED",
+    "updated_at": "2025-08-09 10:53:16",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000008",
+    "order_id": "ORD00002",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-09 21:19:03",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000009",
+    "order_id": "ORD00002",
+    "status": "PACKED",
+    "updated_at": "2025-08-11 02:19:03",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000010",
+    "order_id": "ORD00002",
+    "status": "SHIPPED",
+    "updated_at": "2025-08-11 08:19:03",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000011",
+    "order_id": "ORD00002",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-08-11 12:19:03",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000563",
+    "order_id": "ORD00143",
+    "status": "PLACED",
+    "updated_at": "2025-08-23 19:51:50",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000174",
+    "order_id": "ORD00044",
+    "status": "PLACED",
+    "updated_at": "2025-08-23 21:54:31",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000564",
+    "order_id": "ORD00143",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-24 04:51:50",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000225",
+    "order_id": "ORD00058",
+    "status": "PLACED",
+    "updated_at": "2025-08-24 05:40:34",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000175",
+    "order_id": "ORD00044",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-24 07:54:31",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000226",
+    "order_id": "ORD00058",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-25 05:40:34",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000238",
+    "order_id": "ORD00062",
+    "status": "PLACED",
+    "updated_at": "2025-08-25 08:54:16",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000239",
+    "order_id": "ORD00062",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-25 13:54:16",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000240",
+    "order_id": "ORD00062",
+    "status": "PACKED",
+    "updated_at": "2025-08-26 01:54:16",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000241",
+    "order_id": "ORD00062",
+    "status": "SHIPPED",
+    "updated_at": "2025-08-26 06:54:16",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000242",
+    "order_id": "ORD00062",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-08-26 08:54:16",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000243",
+    "order_id": "ORD00062",
+    "status": "DELIVERED",
+    "updated_at": "2025-08-26 23:54:16",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000535",
+    "order_id": "ORD00136",
+    "status": "PLACED",
+    "updated_at": "2025-08-29 03:53:31",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000536",
+    "order_id": "ORD00136",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-29 17:53:31",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000537",
+    "order_id": "ORD00136",
+    "status": "PACKED",
+    "updated_at": "2025-08-30 17:53:31",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000582",
+    "order_id": "ORD00149",
+    "status": "PLACED",
+    "updated_at": "2025-08-31 05:56:13",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000538",
+    "order_id": "ORD00136",
+    "status": "SHIPPED",
+    "updated_at": "2025-08-31 09:53:31",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000583",
+    "order_id": "ORD00149",
+    "status": "CONFIRMED",
+    "updated_at": "2025-08-31 18:56:13",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000584",
+    "order_id": "ORD00149",
+    "status": "PACKED",
+    "updated_at": "2025-09-01 00:56:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000585",
+    "order_id": "ORD00149",
+    "status": "SHIPPED",
+    "updated_at": "2025-09-02 05:56:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000586",
+    "order_id": "ORD00149",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-09-02 18:56:13",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000278",
+    "order_id": "ORD00072",
+    "status": "PLACED",
+    "updated_at": "2025-09-09 03:30:35",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000279",
+    "order_id": "ORD00072",
+    "status": "CONFIRMED",
+    "updated_at": "2025-09-10 05:30:35",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000201",
+    "order_id": "ORD00050",
+    "status": "PLACED",
+    "updated_at": "2025-09-10 13:42:11",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000280",
+    "order_id": "ORD00072",
+    "status": "PACKED",
+    "updated_at": "2025-09-11 07:30:35",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000281",
+    "order_id": "ORD00072",
+    "status": "SHIPPED",
+    "updated_at": "2025-09-12 06:30:35",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000282",
+    "order_id": "ORD00072",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-09-13 00:30:35",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000283",
+    "order_id": "ORD00072",
+    "status": "DELIVERED",
+    "updated_at": "2025-09-13 18:30:35",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000290",
+    "order_id": "ORD00075",
+    "status": "PLACED",
+    "updated_at": "2025-09-17 16:19:07",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000148",
+    "order_id": "ORD00038",
+    "status": "PLACED",
+    "updated_at": "2025-09-20 09:27:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000149",
+    "order_id": "ORD00038",
+    "status": "CONFIRMED",
+    "updated_at": "2025-09-21 11:27:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000150",
+    "order_id": "ORD00038",
+    "status": "PACKED",
+    "updated_at": "2025-09-22 02:27:58",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000545",
+    "order_id": "ORD00138",
+    "status": "PLACED",
+    "updated_at": "2025-09-23 14:45:42",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000546",
+    "order_id": "ORD00138",
+    "status": "CONFIRMED",
+    "updated_at": "2025-09-24 10:45:42",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000547",
+    "order_id": "ORD00138",
+    "status": "PACKED",
+    "updated_at": "2025-09-25 13:45:42",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000548",
+    "order_id": "ORD00138",
+    "status": "SHIPPED",
+    "updated_at": "2025-09-26 19:45:42",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000549",
+    "order_id": "ORD00138",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-09-26 22:45:42",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000131",
+    "order_id": "ORD00033",
+    "status": "PLACED",
+    "updated_at": "2025-10-02 10:15:33",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000399",
+    "order_id": "ORD00102",
+    "status": "PLACED",
+    "updated_at": "2025-10-02 19:44:19",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000132",
+    "order_id": "ORD00033",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-03 02:15:33",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000400",
+    "order_id": "ORD00102",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-03 18:44:19",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000401",
+    "order_id": "ORD00102",
+    "status": "PACKED",
+    "updated_at": "2025-10-04 08:44:19",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000402",
+    "order_id": "ORD00102",
+    "status": "SHIPPED",
+    "updated_at": "2025-10-05 11:44:19",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000403",
+    "order_id": "ORD00102",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-10-06 05:44:19",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000394",
+    "order_id": "ORD00100",
+    "status": "PLACED",
+    "updated_at": "2025-10-06 22:29:01",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000395",
+    "order_id": "ORD00100",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-07 21:29:01",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000396",
+    "order_id": "ORD00100",
+    "status": "PACKED",
+    "updated_at": "2025-10-09 03:29:01",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000449",
+    "order_id": "ORD00115",
+    "status": "PLACED",
+    "updated_at": "2025-10-13 11:37:11",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000450",
+    "order_id": "ORD00115",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-14 08:37:11",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000451",
+    "order_id": "ORD00115",
+    "status": "PACKED",
+    "updated_at": "2025-10-15 04:37:11",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000208",
+    "order_id": "ORD00054",
+    "status": "PLACED",
+    "updated_at": "2025-10-15 12:02:23",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000452",
+    "order_id": "ORD00115",
+    "status": "SHIPPED",
+    "updated_at": "2025-10-15 23:37:11",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000443",
+    "order_id": "ORD00114",
+    "status": "PLACED",
+    "updated_at": "2025-10-16 11:10:44",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000423",
+    "order_id": "ORD00109",
+    "status": "PLACED",
+    "updated_at": "2025-10-16 22:46:14",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000176",
+    "order_id": "ORD00045",
+    "status": "PLACED",
+    "updated_at": "2025-10-17 00:56:30",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000444",
+    "order_id": "ORD00114",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-17 03:10:44",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000424",
+    "order_id": "ORD00109",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-17 08:46:14",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000177",
+    "order_id": "ORD00045",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-17 09:56:30",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000445",
+    "order_id": "ORD00114",
+    "status": "PACKED",
+    "updated_at": "2025-10-18 07:10:44",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000178",
+    "order_id": "ORD00045",
+    "status": "PACKED",
+    "updated_at": "2025-10-18 13:56:30",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000179",
+    "order_id": "ORD00045",
+    "status": "SHIPPED",
+    "updated_at": "2025-10-19 09:56:30",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000446",
+    "order_id": "ORD00114",
+    "status": "SHIPPED",
+    "updated_at": "2025-10-19 11:10:44",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000447",
+    "order_id": "ORD00114",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-10-20 10:10:44",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000448",
+    "order_id": "ORD00114",
+    "status": "DELIVERED",
+    "updated_at": "2025-10-20 16:10:44",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000171",
+    "order_id": "ORD00043",
+    "status": "PLACED",
+    "updated_at": "2025-10-20 17:13:43",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000172",
+    "order_id": "ORD00043",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-21 18:13:43",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000173",
+    "order_id": "ORD00043",
+    "status": "PACKED",
+    "updated_at": "2025-10-22 08:13:43",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000497",
+    "order_id": "ORD00126",
+    "status": "PLACED",
+    "updated_at": "2025-10-24 16:34:21",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000498",
+    "order_id": "ORD00126",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-25 07:34:21",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000376",
+    "order_id": "ORD00096",
+    "status": "PLACED",
+    "updated_at": "2025-10-26 02:08:33",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000092",
+    "order_id": "ORD00024",
+    "status": "PLACED",
+    "updated_at": "2025-10-26 09:52:38",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000093",
+    "order_id": "ORD00024",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-26 12:52:38",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000377",
+    "order_id": "ORD00096",
+    "status": "CONFIRMED",
+    "updated_at": "2025-10-27 05:08:33",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000378",
+    "order_id": "ORD00096",
+    "status": "PACKED",
+    "updated_at": "2025-10-27 10:08:33",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000379",
+    "order_id": "ORD00096",
+    "status": "SHIPPED",
+    "updated_at": "2025-10-28 04:08:33",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000380",
+    "order_id": "ORD00096",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-10-28 13:08:33",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000381",
+    "order_id": "ORD00096",
+    "status": "DELIVERED",
+    "updated_at": "2025-10-29 10:08:33",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000142",
+    "order_id": "ORD00036",
+    "status": "PLACED",
+    "updated_at": "2025-11-03 14:04:11",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000143",
+    "order_id": "ORD00036",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-04 17:04:11",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000144",
+    "order_id": "ORD00036",
+    "status": "PACKED",
+    "updated_at": "2025-11-05 14:04:11",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000145",
+    "order_id": "ORD00036",
+    "status": "SHIPPED",
+    "updated_at": "2025-11-05 18:04:11",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000146",
+    "order_id": "ORD00036",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-11-06 08:04:11",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000045",
+    "order_id": "ORD00012",
+    "status": "PLACED",
+    "updated_at": "2025-11-07 19:32:42",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000046",
+    "order_id": "ORD00012",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-08 16:32:42",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000235",
+    "order_id": "ORD00061",
+    "status": "PLACED",
+    "updated_at": "2025-11-09 00:43:41",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000291",
+    "order_id": "ORD00076",
+    "status": "PLACED",
+    "updated_at": "2025-11-09 04:58:15",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000236",
+    "order_id": "ORD00061",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-09 06:43:41",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000047",
+    "order_id": "ORD00012",
+    "status": "PACKED",
+    "updated_at": "2025-11-09 18:32:42",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000048",
+    "order_id": "ORD00012",
+    "status": "SHIPPED",
+    "updated_at": "2025-11-10 03:32:42",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000237",
+    "order_id": "ORD00061",
+    "status": "PACKED",
+    "updated_at": "2025-11-10 03:43:41",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000292",
+    "order_id": "ORD00076",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-10 05:58:15",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000049",
+    "order_id": "ORD00012",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-11-10 14:32:42",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000293",
+    "order_id": "ORD00076",
+    "status": "PACKED",
+    "updated_at": "2025-11-11 01:58:15",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000294",
+    "order_id": "ORD00077",
+    "status": "PLACED",
+    "updated_at": "2025-11-11 17:22:08",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000050",
+    "order_id": "ORD00012",
+    "status": "DELIVERED",
+    "updated_at": "2025-11-11 20:32:42",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000574",
+    "order_id": "ORD00147",
+    "status": "PLACED",
+    "updated_at": "2025-11-12 00:20:58",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000575",
+    "order_id": "ORD00147",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-12 09:20:58",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000204",
+    "order_id": "ORD00052",
+    "status": "PLACED",
+    "updated_at": "2025-11-13 12:22:09",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000205",
+    "order_id": "ORD00052",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-14 06:22:09",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000206",
+    "order_id": "ORD00052",
+    "status": "PACKED",
+    "updated_at": "2025-11-15 06:22:09",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000065",
+    "order_id": "ORD00017",
+    "status": "PLACED",
+    "updated_at": "2025-11-15 08:59:44",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000066",
+    "order_id": "ORD00017",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-16 11:59:44",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000067",
+    "order_id": "ORD00017",
+    "status": "PACKED",
+    "updated_at": "2025-11-16 17:59:44",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000068",
+    "order_id": "ORD00017",
+    "status": "SHIPPED",
+    "updated_at": "2025-11-17 04:59:44",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000337",
+    "order_id": "ORD00087",
+    "status": "PLACED",
+    "updated_at": "2025-11-17 05:24:10",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000037",
+    "order_id": "ORD00009",
+    "status": "PLACED",
+    "updated_at": "2025-11-17 05:53:22",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000338",
+    "order_id": "ORD00087",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-17 08:24:10",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000038",
+    "order_id": "ORD00009",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-17 13:53:22",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000339",
+    "order_id": "ORD00087",
+    "status": "PACKED",
+    "updated_at": "2025-11-17 22:24:10",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000069",
+    "order_id": "ORD00017",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-11-18 04:59:44",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000039",
+    "order_id": "ORD00009",
+    "status": "PACKED",
+    "updated_at": "2025-11-18 15:53:22",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000340",
+    "order_id": "ORD00087",
+    "status": "SHIPPED",
+    "updated_at": "2025-11-19 03:24:10",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000070",
+    "order_id": "ORD00017",
+    "status": "DELIVERED",
+    "updated_at": "2025-11-19 06:59:44",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000341",
+    "order_id": "ORD00087",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-11-19 11:24:10",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000324",
+    "order_id": "ORD00084",
+    "status": "PLACED",
+    "updated_at": "2025-11-19 14:05:14",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000071",
+    "order_id": "ORD00017",
+    "status": "RETURNED",
+    "updated_at": "2025-11-19 22:59:44",
+    "updated_by": "system",
+    "notes": "Customer requested cancellation"
+  },
+  {
+    "status_id": "STA000342",
+    "order_id": "ORD00087",
+    "status": "DELIVERED",
+    "updated_at": "2025-11-20 04:24:10",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000325",
+    "order_id": "ORD00084",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-20 09:05:14",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000326",
+    "order_id": "ORD00084",
+    "status": "PACKED",
+    "updated_at": "2025-11-20 12:05:14",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000327",
+    "order_id": "ORD00084",
+    "status": "SHIPPED",
+    "updated_at": "2025-11-21 10:05:14",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000328",
+    "order_id": "ORD00084",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-11-22 13:05:14",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000329",
+    "order_id": "ORD00084",
+    "status": "DELIVERED",
+    "updated_at": "2025-11-23 13:05:14",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000474",
+    "order_id": "ORD00121",
+    "status": "PLACED",
+    "updated_at": "2025-11-24 08:16:24",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000128",
+    "order_id": "ORD00032",
+    "status": "PLACED",
+    "updated_at": "2025-11-24 10:02:34",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000475",
+    "order_id": "ORD00121",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-25 03:16:24",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000129",
+    "order_id": "ORD00032",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-25 10:02:34",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000476",
+    "order_id": "ORD00121",
+    "status": "PACKED",
+    "updated_at": "2025-11-25 15:16:24",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000130",
+    "order_id": "ORD00032",
+    "status": "PACKED",
+    "updated_at": "2025-11-25 18:02:34",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000477",
+    "order_id": "ORD00121",
+    "status": "SHIPPED",
+    "updated_at": "2025-11-26 07:16:24",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000519",
+    "order_id": "ORD00132",
+    "status": "PLACED",
+    "updated_at": "2025-11-26 14:06:51",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000478",
+    "order_id": "ORD00121",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-11-27 10:16:24",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000479",
+    "order_id": "ORD00121",
+    "status": "DELIVERED",
+    "updated_at": "2025-11-28 08:16:24",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000489",
+    "order_id": "ORD00124",
+    "status": "PLACED",
+    "updated_at": "2025-11-28 16:18:58",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000490",
+    "order_id": "ORD00124",
+    "status": "CONFIRMED",
+    "updated_at": "2025-11-29 05:18:58",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000491",
+    "order_id": "ORD00124",
+    "status": "PACKED",
+    "updated_at": "2025-11-30 10:18:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000019",
+    "order_id": "ORD00006",
+    "status": "PLACED",
+    "updated_at": "2025-11-30 23:48:18",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000020",
+    "order_id": "ORD00006",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-01 02:48:18",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000250",
+    "order_id": "ORD00064",
+    "status": "PLACED",
+    "updated_at": "2025-12-01 05:58:03",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000492",
+    "order_id": "ORD00124",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-01 07:18:58",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000021",
+    "order_id": "ORD00006",
+    "status": "PACKED",
+    "updated_at": "2025-12-02 02:48:18",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000251",
+    "order_id": "ORD00064",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-02 08:58:03",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000493",
+    "order_id": "ORD00124",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-12-02 11:18:58",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000252",
+    "order_id": "ORD00064",
+    "status": "PACKED",
+    "updated_at": "2025-12-02 15:58:03",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000022",
+    "order_id": "ORD00006",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-02 18:48:18",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000023",
+    "order_id": "ORD00006",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-12-03 07:48:18",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000024",
+    "order_id": "ORD00006",
+    "status": "DELIVERED",
+    "updated_at": "2025-12-03 18:48:18",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000253",
+    "order_id": "ORD00064",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-03 21:58:03",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000254",
+    "order_id": "ORD00064",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-12-03 23:58:03",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000255",
+    "order_id": "ORD00064",
+    "status": "DELIVERED",
+    "updated_at": "2025-12-04 19:58:03",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000232",
+    "order_id": "ORD00060",
+    "status": "PLACED",
+    "updated_at": "2025-12-10 02:56:00",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000233",
+    "order_id": "ORD00060",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-10 15:56:00",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000103",
+    "order_id": "ORD00027",
+    "status": "PLACED",
+    "updated_at": "2025-12-11 11:09:59",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000234",
+    "order_id": "ORD00060",
+    "status": "PACKED",
+    "updated_at": "2025-12-11 13:56:00",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000104",
+    "order_id": "ORD00027",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-12 00:09:59",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000105",
+    "order_id": "ORD00027",
+    "status": "PACKED",
+    "updated_at": "2025-12-13 03:09:59",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000106",
+    "order_id": "ORD00027",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-14 04:09:59",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000107",
+    "order_id": "ORD00027",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-12-14 08:09:59",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000108",
+    "order_id": "ORD00027",
+    "status": "DELIVERED",
+    "updated_at": "2025-12-15 05:09:59",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000505",
+    "order_id": "ORD00128",
+    "status": "PLACED",
+    "updated_at": "2025-12-20 00:49:56",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000209",
+    "order_id": "ORD00055",
+    "status": "PLACED",
+    "updated_at": "2025-12-20 06:25:29",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000506",
+    "order_id": "ORD00128",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-20 15:49:56",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000453",
+    "order_id": "ORD00116",
+    "status": "PLACED",
+    "updated_at": "2025-12-21 01:32:46",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000454",
+    "order_id": "ORD00116",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-21 06:32:46",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000507",
+    "order_id": "ORD00128",
+    "status": "PACKED",
+    "updated_at": "2025-12-21 06:49:56",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000210",
+    "order_id": "ORD00055",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-21 07:25:29",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000508",
+    "order_id": "ORD00128",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-21 23:49:56",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000211",
+    "order_id": "ORD00055",
+    "status": "PACKED",
+    "updated_at": "2025-12-22 03:25:29",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000455",
+    "order_id": "ORD00116",
+    "status": "PACKED",
+    "updated_at": "2025-12-22 05:32:46",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000212",
+    "order_id": "ORD00055",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-22 10:25:29",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000456",
+    "order_id": "ORD00116",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-22 12:32:46",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000391",
+    "order_id": "ORD00099",
+    "status": "PLACED",
+    "updated_at": "2025-12-22 16:02:12",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000213",
+    "order_id": "ORD00055",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-12-22 16:25:29",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000214",
+    "order_id": "ORD00055",
+    "status": "DELIVERED",
+    "updated_at": "2025-12-22 19:25:29",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000457",
+    "order_id": "ORD00116",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-12-23 08:32:46",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000392",
+    "order_id": "ORD00099",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-23 22:02:12",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000393",
+    "order_id": "ORD00099",
+    "status": "PACKED",
+    "updated_at": "2025-12-24 07:02:12",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000147",
+    "order_id": "ORD00037",
+    "status": "PLACED",
+    "updated_at": "2025-12-25 20:40:58",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000195",
+    "order_id": "ORD00049",
+    "status": "PLACED",
+    "updated_at": "2025-12-28 21:47:37",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000074",
+    "order_id": "ORD00020",
+    "status": "PLACED",
+    "updated_at": "2025-12-29 01:00:29",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000196",
+    "order_id": "ORD00049",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-29 03:47:37",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000197",
+    "order_id": "ORD00049",
+    "status": "PACKED",
+    "updated_at": "2025-12-29 17:47:37",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000075",
+    "order_id": "ORD00020",
+    "status": "CONFIRMED",
+    "updated_at": "2025-12-29 23:00:29",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000198",
+    "order_id": "ORD00049",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-30 20:47:37",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000076",
+    "order_id": "ORD00020",
+    "status": "PACKED",
+    "updated_at": "2025-12-30 23:00:29",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000077",
+    "order_id": "ORD00020",
+    "status": "SHIPPED",
+    "updated_at": "2025-12-31 10:00:29",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000199",
+    "order_id": "ORD00049",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2025-12-31 15:47:37",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000200",
+    "order_id": "ORD00049",
+    "status": "DELIVERED",
+    "updated_at": "2026-01-01 17:47:37",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000109",
+    "order_id": "ORD00028",
+    "status": "PLACED",
+    "updated_at": "2026-01-05 03:34:22",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000110",
+    "order_id": "ORD00028",
+    "status": "CONFIRMED",
+    "updated_at": "2026-01-05 19:34:22",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000086",
+    "order_id": "ORD00023",
+    "status": "PLACED",
+    "updated_at": "2026-01-05 23:11:00",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000111",
+    "order_id": "ORD00028",
+    "status": "PACKED",
+    "updated_at": "2026-01-06 02:34:22",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000112",
+    "order_id": "ORD00028",
+    "status": "SHIPPED",
+    "updated_at": "2026-01-06 15:34:22",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000113",
+    "order_id": "ORD00028",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-01-06 18:34:22",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000087",
+    "order_id": "ORD00023",
+    "status": "CONFIRMED",
+    "updated_at": "2026-01-07 01:11:00",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000088",
+    "order_id": "ORD00023",
+    "status": "PACKED",
+    "updated_at": "2026-01-07 07:11:00",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000114",
+    "order_id": "ORD00028",
+    "status": "DELIVERED",
+    "updated_at": "2026-01-07 15:34:22",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000089",
+    "order_id": "ORD00023",
+    "status": "SHIPPED",
+    "updated_at": "2026-01-07 20:11:00",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000090",
+    "order_id": "ORD00023",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-01-09 00:11:00",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000091",
+    "order_id": "ORD00023",
+    "status": "DELIVERED",
+    "updated_at": "2026-01-10 04:11:00",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000415",
+    "order_id": "ORD00106",
+    "status": "PLACED",
+    "updated_at": "2026-01-11 08:17:40",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000416",
+    "order_id": "ORD00106",
+    "status": "CONFIRMED",
+    "updated_at": "2026-01-11 13:17:40",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000360",
+    "order_id": "ORD00092",
+    "status": "PLACED",
+    "updated_at": "2026-01-16 02:00:01",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000133",
+    "order_id": "ORD00034",
+    "status": "PLACED",
+    "updated_at": "2026-01-16 10:15:25",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000361",
+    "order_id": "ORD00092",
+    "status": "CONFIRMED",
+    "updated_at": "2026-01-17 03:00:01",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000134",
+    "order_id": "ORD00034",
+    "status": "CONFIRMED",
+    "updated_at": "2026-01-17 09:15:25",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000362",
+    "order_id": "ORD00092",
+    "status": "PACKED",
+    "updated_at": "2026-01-17 19:00:01",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000135",
+    "order_id": "ORD00034",
+    "status": "PACKED",
+    "updated_at": "2026-01-18 09:15:25",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000136",
+    "order_id": "ORD00034",
+    "status": "SHIPPED",
+    "updated_at": "2026-01-19 04:15:25",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000137",
+    "order_id": "ORD00034",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-01-20 10:15:25",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000138",
+    "order_id": "ORD00034",
+    "status": "DELIVERED",
+    "updated_at": "2026-01-21 15:15:25",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000565",
+    "order_id": "ORD00144",
+    "status": "PLACED",
+    "updated_at": "2026-01-23 13:56:04",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000566",
+    "order_id": "ORD00144",
+    "status": "CONFIRMED",
+    "updated_at": "2026-01-23 19:56:04",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000567",
+    "order_id": "ORD00144",
+    "status": "PACKED",
+    "updated_at": "2026-01-24 21:56:04",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000272",
+    "order_id": "ORD00071",
+    "status": "PLACED",
+    "updated_at": "2026-01-25 23:28:39",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000273",
+    "order_id": "ORD00071",
+    "status": "CONFIRMED",
+    "updated_at": "2026-01-26 23:28:39",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000274",
+    "order_id": "ORD00071",
+    "status": "PACKED",
+    "updated_at": "2026-01-27 21:28:39",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000275",
+    "order_id": "ORD00071",
+    "status": "SHIPPED",
+    "updated_at": "2026-01-28 10:28:39",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000276",
+    "order_id": "ORD00071",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-01-28 19:28:39",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000277",
+    "order_id": "ORD00071",
+    "status": "DELIVERED",
+    "updated_at": "2026-01-29 12:28:39",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000057",
+    "order_id": "ORD00014",
+    "status": "PLACED",
+    "updated_at": "2026-02-03 00:37:00",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000558",
+    "order_id": "ORD00141",
+    "status": "PLACED",
+    "updated_at": "2026-02-03 20:49:38",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000058",
+    "order_id": "ORD00014",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-04 00:37:00",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000480",
+    "order_id": "ORD00122",
+    "status": "PLACED",
+    "updated_at": "2026-02-04 12:26:56",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000559",
+    "order_id": "ORD00141",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-04 20:49:38",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000560",
+    "order_id": "ORD00141",
+    "status": "PACKED",
+    "updated_at": "2026-02-04 22:49:38",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000481",
+    "order_id": "ORD00122",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-05 04:26:56",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000561",
+    "order_id": "ORD00141",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-05 15:49:38",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000482",
+    "order_id": "ORD00122",
+    "status": "PACKED",
+    "updated_at": "2026-02-05 18:26:56",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000483",
+    "order_id": "ORD00122",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-06 18:26:56",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000484",
+    "order_id": "ORD00122",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-02-07 02:26:56",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000295",
+    "order_id": "ORD00078",
+    "status": "PLACED",
+    "updated_at": "2026-02-07 19:24:38",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000485",
+    "order_id": "ORD00122",
+    "status": "DELIVERED",
+    "updated_at": "2026-02-08 04:26:56",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000296",
+    "order_id": "ORD00078",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-08 10:24:38",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000297",
+    "order_id": "ORD00078",
+    "status": "PACKED",
+    "updated_at": "2026-02-09 12:24:38",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000298",
+    "order_id": "ORD00078",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-10 14:24:38",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000299",
+    "order_id": "ORD00078",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-02-11 03:24:38",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000186",
+    "order_id": "ORD00047",
+    "status": "PLACED",
+    "updated_at": "2026-02-11 12:03:51",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000300",
+    "order_id": "ORD00078",
+    "status": "DELIVERED",
+    "updated_at": "2026-02-11 19:24:38",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000187",
+    "order_id": "ORD00047",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-11 23:03:51",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000188",
+    "order_id": "ORD00047",
+    "status": "PACKED",
+    "updated_at": "2026-02-13 04:03:51",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000219",
+    "order_id": "ORD00057",
+    "status": "PLACED",
+    "updated_at": "2026-02-13 04:56:24",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000220",
+    "order_id": "ORD00057",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-13 16:56:24",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000189",
+    "order_id": "ORD00047",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-13 19:03:51",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000221",
+    "order_id": "ORD00057",
+    "status": "PACKED",
+    "updated_at": "2026-02-14 08:56:24",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000190",
+    "order_id": "ORD00047",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-02-15 01:03:51",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000222",
+    "order_id": "ORD00057",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-15 03:56:24",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000223",
+    "order_id": "ORD00057",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-02-16 02:56:24",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000224",
+    "order_id": "ORD00057",
+    "status": "DELIVERED",
+    "updated_at": "2026-02-16 23:56:24",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000587",
+    "order_id": "ORD00150",
+    "status": "PLACED",
+    "updated_at": "2026-02-17 23:11:26",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000215",
+    "order_id": "ORD00056",
+    "status": "PLACED",
+    "updated_at": "2026-02-22 05:13:41",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000216",
+    "order_id": "ORD00056",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-22 20:13:41",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000217",
+    "order_id": "ORD00056",
+    "status": "PACKED",
+    "updated_at": "2026-02-24 01:13:41",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000409",
+    "order_id": "ORD00105",
+    "status": "PLACED",
+    "updated_at": "2026-02-24 03:17:21",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000151",
+    "order_id": "ORD00039",
+    "status": "PLACED",
+    "updated_at": "2026-02-24 11:29:59",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000410",
+    "order_id": "ORD00105",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-24 13:17:21",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000121",
+    "order_id": "ORD00030",
+    "status": "PLACED",
+    "updated_at": "2026-02-24 16:10:02",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000464",
+    "order_id": "ORD00119",
+    "status": "PLACED",
+    "updated_at": "2026-02-24 18:20:45",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000152",
+    "order_id": "ORD00039",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-25 00:29:59",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000218",
+    "order_id": "ORD00056",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-25 01:13:41",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000411",
+    "order_id": "ORD00105",
+    "status": "PACKED",
+    "updated_at": "2026-02-25 03:17:21",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000122",
+    "order_id": "ORD00030",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-25 15:10:02",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000465",
+    "order_id": "ORD00119",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-25 22:20:45",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000123",
+    "order_id": "ORD00030",
+    "status": "PACKED",
+    "updated_at": "2026-02-26 04:10:02",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000412",
+    "order_id": "ORD00105",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-26 04:17:21",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000466",
+    "order_id": "ORD00119",
+    "status": "PACKED",
+    "updated_at": "2026-02-26 11:20:45",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000413",
+    "order_id": "ORD00105",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-02-26 16:17:21",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000124",
+    "order_id": "ORD00030",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-26 20:10:02",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000414",
+    "order_id": "ORD00105",
+    "status": "DELIVERED",
+    "updated_at": "2026-02-26 21:17:21",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000467",
+    "order_id": "ORD00119",
+    "status": "SHIPPED",
+    "updated_at": "2026-02-26 23:20:45",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000335",
+    "order_id": "ORD00086",
+    "status": "PLACED",
+    "updated_at": "2026-02-27 12:16:14",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000125",
+    "order_id": "ORD00030",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-02-27 16:10:02",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000336",
+    "order_id": "ORD00086",
+    "status": "CONFIRMED",
+    "updated_at": "2026-02-28 00:16:14",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000468",
+    "order_id": "ORD00119",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-02-28 02:20:45",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000469",
+    "order_id": "ORD00119",
+    "status": "DELIVERED",
+    "updated_at": "2026-02-28 20:20:45",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000301",
+    "order_id": "ORD00079",
+    "status": "PLACED",
+    "updated_at": "2026-03-03 20:11:46",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000302",
+    "order_id": "ORD00079",
+    "status": "CONFIRMED",
+    "updated_at": "2026-03-04 01:11:46",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000303",
+    "order_id": "ORD00079",
+    "status": "PACKED",
+    "updated_at": "2026-03-04 20:11:46",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000304",
+    "order_id": "ORD00079",
+    "status": "SHIPPED",
+    "updated_at": "2026-03-05 14:11:46",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000305",
+    "order_id": "ORD00079",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-03-06 15:11:46",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000532",
+    "order_id": "ORD00135",
+    "status": "PLACED",
+    "updated_at": "2026-03-10 14:22:52",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000533",
+    "order_id": "ORD00135",
+    "status": "CONFIRMED",
+    "updated_at": "2026-03-11 16:22:52",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000534",
+    "order_id": "ORD00135",
+    "status": "PACKED",
+    "updated_at": "2026-03-12 09:22:52",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000517",
+    "order_id": "ORD00131",
+    "status": "PLACED",
+    "updated_at": "2026-03-13 15:43:46",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000518",
+    "order_id": "ORD00131",
+    "status": "CONFIRMED",
+    "updated_at": "2026-03-14 07:43:46",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000158",
+    "order_id": "ORD00041",
+    "status": "PLACED",
+    "updated_at": "2026-03-15 13:09:17",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000159",
+    "order_id": "ORD00041",
+    "status": "CONFIRMED",
+    "updated_at": "2026-03-16 17:09:17",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000160",
+    "order_id": "ORD00041",
+    "status": "PACKED",
+    "updated_at": "2026-03-16 21:09:17",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000397",
+    "order_id": "ORD00101",
+    "status": "PLACED",
+    "updated_at": "2026-03-17 09:40:53",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000161",
+    "order_id": "ORD00041",
+    "status": "SHIPPED",
+    "updated_at": "2026-03-17 19:09:17",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000398",
+    "order_id": "ORD00101",
+    "status": "CONFIRMED",
+    "updated_at": "2026-03-18 11:40:53",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000162",
+    "order_id": "ORD00041",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-03-18 17:09:17",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000163",
+    "order_id": "ORD00041",
+    "status": "DELIVERED",
+    "updated_at": "2026-03-19 19:09:17",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000269",
+    "order_id": "ORD00070",
+    "status": "PLACED",
+    "updated_at": "2026-03-20 02:47:18",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000270",
+    "order_id": "ORD00070",
+    "status": "CONFIRMED",
+    "updated_at": "2026-03-20 05:47:18",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000271",
+    "order_id": "ORD00070",
+    "status": "PACKED",
+    "updated_at": "2026-03-20 21:47:18",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000330",
+    "order_id": "ORD00085",
+    "status": "PLACED",
+    "updated_at": "2026-03-28 03:33:19",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000331",
+    "order_id": "ORD00085",
+    "status": "CONFIRMED",
+    "updated_at": "2026-03-29 08:33:19",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000332",
+    "order_id": "ORD00085",
+    "status": "PACKED",
+    "updated_at": "2026-03-29 19:33:19",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000333",
+    "order_id": "ORD00085",
+    "status": "SHIPPED",
+    "updated_at": "2026-03-30 22:33:19",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000334",
+    "order_id": "ORD00085",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-03-31 01:33:19",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000191",
+    "order_id": "ORD00048",
+    "status": "PLACED",
+    "updated_at": "2026-04-06 07:31:38",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000192",
+    "order_id": "ORD00048",
+    "status": "CONFIRMED",
+    "updated_at": "2026-04-06 20:31:38",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000193",
+    "order_id": "ORD00048",
+    "status": "PACKED",
+    "updated_at": "2026-04-07 00:31:38",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000194",
+    "order_id": "ORD00048",
+    "status": "SHIPPED",
+    "updated_at": "2026-04-07 18:31:38",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000202",
+    "order_id": "ORD00051",
+    "status": "PLACED",
+    "updated_at": "2026-04-09 22:08:05",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000203",
+    "order_id": "ORD00051",
+    "status": "CONFIRMED",
+    "updated_at": "2026-04-10 10:08:05",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000306",
+    "order_id": "ORD00080",
+    "status": "PLACED",
+    "updated_at": "2026-04-19 14:11:25",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000307",
+    "order_id": "ORD00080",
+    "status": "CONFIRMED",
+    "updated_at": "2026-04-20 09:11:25",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000425",
+    "order_id": "ORD00110",
+    "status": "PLACED",
+    "updated_at": "2026-04-20 13:45:23",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000426",
+    "order_id": "ORD00110",
+    "status": "CONFIRMED",
+    "updated_at": "2026-04-21 02:45:23",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000427",
+    "order_id": "ORD00110",
+    "status": "PACKED",
+    "updated_at": "2026-04-21 11:45:23",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000308",
+    "order_id": "ORD00080",
+    "status": "PACKED",
+    "updated_at": "2026-04-21 13:11:25",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000309",
+    "order_id": "ORD00080",
+    "status": "SHIPPED",
+    "updated_at": "2026-04-21 22:11:25",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000310",
+    "order_id": "ORD00080",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-04-22 11:11:25",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000311",
+    "order_id": "ORD00080",
+    "status": "DELIVERED",
+    "updated_at": "2026-04-22 21:11:25",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000244",
+    "order_id": "ORD00063",
+    "status": "PLACED",
+    "updated_at": "2026-04-26 20:09:13",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000245",
+    "order_id": "ORD00063",
+    "status": "CONFIRMED",
+    "updated_at": "2026-04-27 18:09:13",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000246",
+    "order_id": "ORD00063",
+    "status": "PACKED",
+    "updated_at": "2026-04-28 20:09:13",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000247",
+    "order_id": "ORD00063",
+    "status": "SHIPPED",
+    "updated_at": "2026-04-29 18:09:13",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000248",
+    "order_id": "ORD00063",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-04-30 13:09:13",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000249",
+    "order_id": "ORD00063",
+    "status": "DELIVERED",
+    "updated_at": "2026-04-30 20:09:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000265",
+    "order_id": "ORD00068",
+    "status": "PLACED",
+    "updated_at": "2026-05-01 17:55:32",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000266",
+    "order_id": "ORD00068",
+    "status": "CONFIRMED",
+    "updated_at": "2026-05-02 05:55:32",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000404",
+    "order_id": "ORD00103",
+    "status": "PLACED",
+    "updated_at": "2026-05-18 12:39:44",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000355",
+    "order_id": "ORD00091",
+    "status": "PLACED",
+    "updated_at": "2026-05-21 13:49:59",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000356",
+    "order_id": "ORD00091",
+    "status": "CONFIRMED",
+    "updated_at": "2026-05-22 00:49:59",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000357",
+    "order_id": "ORD00091",
+    "status": "PACKED",
+    "updated_at": "2026-05-22 08:49:59",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000343",
+    "order_id": "ORD00088",
+    "status": "PLACED",
+    "updated_at": "2026-05-22 12:30:54",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000358",
+    "order_id": "ORD00091",
+    "status": "SHIPPED",
+    "updated_at": "2026-05-22 17:49:59",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000344",
+    "order_id": "ORD00088",
+    "status": "CONFIRMED",
+    "updated_at": "2026-05-22 20:30:54",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000359",
+    "order_id": "ORD00091",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-05-23 13:49:59",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000345",
+    "order_id": "ORD00088",
+    "status": "PACKED",
+    "updated_at": "2026-05-23 21:30:54",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000346",
+    "order_id": "ORD00088",
+    "status": "SHIPPED",
+    "updated_at": "2026-05-24 06:30:54",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000347",
+    "order_id": "ORD00088",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-05-24 20:30:54",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000352",
+    "order_id": "ORD00090",
+    "status": "PLACED",
+    "updated_at": "2026-05-24 22:00:30",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000353",
+    "order_id": "ORD00090",
+    "status": "CONFIRMED",
+    "updated_at": "2026-05-25 10:00:30",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000354",
+    "order_id": "ORD00090",
+    "status": "PACKED",
+    "updated_at": "2026-05-25 13:00:30",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000348",
+    "order_id": "ORD00088",
+    "status": "DELIVERED",
+    "updated_at": "2026-05-25 15:30:54",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000486",
+    "order_id": "ORD00123",
+    "status": "PLACED",
+    "updated_at": "2026-05-28 06:50:36",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000487",
+    "order_id": "ORD00123",
+    "status": "CONFIRMED",
+    "updated_at": "2026-05-28 22:50:36",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000488",
+    "order_id": "ORD00123",
+    "status": "PACKED",
+    "updated_at": "2026-05-29 08:50:36",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000552",
+    "order_id": "ORD00140",
+    "status": "PLACED",
+    "updated_at": "2026-05-30 14:25:53",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000553",
+    "order_id": "ORD00140",
+    "status": "CONFIRMED",
+    "updated_at": "2026-05-31 19:25:53",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000554",
+    "order_id": "ORD00140",
+    "status": "PACKED",
+    "updated_at": "2026-05-31 23:25:53",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000555",
+    "order_id": "ORD00140",
+    "status": "SHIPPED",
+    "updated_at": "2026-06-01 09:25:53",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000001",
+    "order_id": "ORD00001",
+    "status": "PLACED",
+    "updated_at": "2026-06-01 10:27:43",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000064",
+    "order_id": "ORD00016",
+    "status": "PLACED",
+    "updated_at": "2026-06-01 12:17:16",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000002",
+    "order_id": "ORD00001",
+    "status": "CONFIRMED",
+    "updated_at": "2026-06-01 19:27:43",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000556",
+    "order_id": "ORD00140",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-06-01 22:25:53",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000557",
+    "order_id": "ORD00140",
+    "status": "DELIVERED",
+    "updated_at": "2026-06-02 01:25:53",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000003",
+    "order_id": "ORD00001",
+    "status": "PACKED",
+    "updated_at": "2026-06-02 01:27:43",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000072",
+    "order_id": "ORD00018",
+    "status": "PLACED",
+    "updated_at": "2026-06-02 06:10:58",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000004",
+    "order_id": "ORD00001",
+    "status": "SHIPPED",
+    "updated_at": "2026-06-02 09:27:43",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000562",
+    "order_id": "ORD00142",
+    "status": "PLACED",
+    "updated_at": "2026-06-03 06:15:08",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000005",
+    "order_id": "ORD00001",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-06-03 06:27:43",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000568",
+    "order_id": "ORD00145",
+    "status": "PLACED",
+    "updated_at": "2026-06-03 23:19:13",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000006",
+    "order_id": "ORD00001",
+    "status": "DELIVERED",
+    "updated_at": "2026-06-04 08:27:43",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000569",
+    "order_id": "ORD00145",
+    "status": "CONFIRMED",
+    "updated_at": "2026-06-04 15:19:13",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000570",
+    "order_id": "ORD00145",
+    "status": "PACKED",
+    "updated_at": "2026-06-05 16:19:13",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000571",
+    "order_id": "ORD00145",
+    "status": "SHIPPED",
+    "updated_at": "2026-06-06 14:19:13",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000572",
+    "order_id": "ORD00145",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-06-07 05:19:13",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000139",
+    "order_id": "ORD00035",
+    "status": "PLACED",
+    "updated_at": "2026-06-13 06:07:20",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000140",
+    "order_id": "ORD00035",
+    "status": "CONFIRMED",
+    "updated_at": "2026-06-13 11:07:20",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000141",
+    "order_id": "ORD00035",
+    "status": "PACKED",
+    "updated_at": "2026-06-14 14:07:20",
+    "updated_by": "warehouse_ops",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000227",
+    "order_id": "ORD00059",
+    "status": "PLACED",
+    "updated_at": "2026-06-27 19:48:08",
+    "updated_by": "courier_partner",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000228",
+    "order_id": "ORD00059",
+    "status": "CONFIRMED",
+    "updated_at": "2026-06-28 06:48:08",
+    "updated_by": "system",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000229",
+    "order_id": "ORD00059",
+    "status": "PACKED",
+    "updated_at": "2026-06-29 02:48:08",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000230",
+    "order_id": "ORD00059",
+    "status": "SHIPPED",
+    "updated_at": "2026-06-30 08:48:08",
+    "updated_by": "customer_support",
+    "notes": ""
+  },
+  {
+    "status_id": "STA000231",
+    "order_id": "ORD00059",
+    "status": "OUT_FOR_DELIVERY",
+    "updated_at": "2026-07-01 12:48:08",
+    "updated_by": "courier_partner",
+    "notes": ""
+  }
+]
